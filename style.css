@@ -865,6 +865,7 @@ button { border: none; background: none; cursor: none; font-family: inherit; }
 .pv-books   { background: linear-gradient(135deg, #1e2b38, #263040); }
 .pv-portfolio { background: linear-gradient(135deg, #2a1f14, var(--charcoal)); }
 .pv-student { background: linear-gradient(135deg, #1c2a1e, #263D32); }
+.pv-intern  { background: linear-gradient(135deg, #1e2b38, #263D32); }
 .pv-icon {
   font-size: 3rem; z-index: 2; position: relative;
   animation: pv-float 3s ease-in-out infinite;
